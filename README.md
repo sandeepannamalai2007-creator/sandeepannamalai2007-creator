@@ -2,15 +2,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="./dark.svg"
+    srcset="./dark.svg?v=original"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="./light.svg"
+    srcset="./light.svg?v=original"
   />
   <img
     alt="Animated profile banner"
-    src="./light.svg"
+    src="./light.svg?v=original"
     width="100%"
   />
 </picture>
