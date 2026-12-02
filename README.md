@@ -1,4 +1,19 @@
 ## Hi there 👋
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./light.svg"
+  />
+  <img
+    alt="Animated profile banner"
+    src="./light.svg"
+    width="100%"
+  />
+</picture>
 
 <!--
 **sandeepannamalai2007-creator/sandeepannamalai2007-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
