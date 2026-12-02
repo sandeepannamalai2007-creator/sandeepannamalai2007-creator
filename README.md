@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there👋
 <a href="https://github.com/sandeepannamalai2007-creator">
   <picture>
     <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg?v=2">
